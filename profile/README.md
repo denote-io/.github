@@ -25,6 +25,7 @@ Denote is an open source software by [Synctune](https://github.com/synctune-io),
 | [denote-json-yaml-viewer](https://github.com/denote-io/denote-json-yaml-viewer) | Structured JSON and YAML viewing. |
 | [denote-kanban](https://github.com/denote-io/denote-kanban) | Kanban boards stored as Markdown. |
 | [denote-linter](https://github.com/denote-io/denote-linter) | Local linting with diagnostics and safe fixes. |
+| [denote-math](https://github.com/denote-io/denote-math) | TeX math in Markdown notes. |
 | [denote-mermaid](https://github.com/denote-io/denote-mermaid) | Mermaid diagrams in Markdown notes. |
 | [denote-note-comments](https://github.com/denote-io/denote-note-comments) | Local note and text-range comments. |
 | [denote-note-graph](https://github.com/denote-io/denote-note-graph) | Explore connections between notes. |
