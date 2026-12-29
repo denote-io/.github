@@ -39,6 +39,8 @@ Denote is an open source software by [Synctune](https://github.com/synctune-io),
 | [denote-templates](https://github.com/denote-io/denote-templates) | Note templates and reusable text snippets. |
 | [denote-import-export](https://github.com/denote-io/denote-import-export) | HTML, PDF, and Word export, and cleanup of Notion exports. |
 | [denote-proofreading](https://github.com/denote-io/denote-proofreading) | Local style and grammar checks, with optional LanguageTool. |
+| [denote-ai-assistant](https://github.com/denote-io/denote-ai-assistant) | Ask questions about your notes with a local model or your own provider. |
+| [denote-text-sorter](https://github.com/denote-io/denote-text-sorter) | Sort dumped text by topic with BM25, no AI. |
 | [denote-reference](https://github.com/denote-io/denote-reference) | A development reference for the plugin contract and lifecycle. |
 
 ## Planned plugins
